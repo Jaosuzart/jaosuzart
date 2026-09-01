@@ -9,8 +9,8 @@
 [![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)]()
 [![PHP](https://img.shields.io/badge/php-646CFF?style=for-the-badge&logo=php&logoColor=white)]()
 [![Mysql](https://img.shields.io/badge/mysql-646CFF?style=for-the-badge&logo=mysql&logoColor=white)]()
-https://img.shields.io/badge/SQLite-4169E1?logo=sqlite&logoColor=fff&style=plastic
-https://shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=FFF&style=flat-square
+[![SQLite](https://img.shields.io/badge/SQLite-4169E1?style=for-the-badge&logo=sqlite&logoColor=white)]()
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)]()
 ### Minhas estatísticas no GitHub
  ## 🚀 Projetos em Destaque
 | Front-End | Back-End | Full-Stack |
