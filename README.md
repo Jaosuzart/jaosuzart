@@ -1,4 +1,4 @@
-### Olá, eu sou João Marcelo, sou estudante de técnico em desenvolvimento de Sistemas no SENAI com as seguintes soft-skiils: HTML, CSS, JS, PHP e MYSQl e Node.js
+### Olá, eu sou João Marcelo, sou estudante de técnico em desenvolvimento de Sistemas no SENAI com as seguintes soft-skiils: HTML, CSS, JS, PHP e MYSQL e Node.js
 ### Conecte-se comigo
 
 ---[https://www.linkedin.com/in/joao-marcelo-suzart-lima-castro/]
